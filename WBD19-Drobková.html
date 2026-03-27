@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head> <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Spongebobovi v kalhotách</title>
+  <style>
+    .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+   
+    #hlavni-popis:checked ~ .hlavni-popis { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    #hlavni-postava:checked ~ .hlavni-postava { display: block; }
+    #specialni-dily:checked ~ .specialni-dily { display: block; } 
+    body { margin: 0;}
+ section{
+    background-color: PaleTurquoise;
+    padding: 12px;
+ }
+ h1{text-align: center;}
+ .tabs{
+    max-width: 800px;
+    margin: 60px auto 60xp auto;
+ }
+.tabs p {
+    padding: 12px;
+    background-color: aquamarine;
+    border: 5px solid  CornflowerBlue;
+    border-radius: 24px;
+    margin: 0;
+    font-size: 24xp;
+    line-height: 150%;
+}
+img { float: left; height: 100px; margin: right;}
+
+.tab-head { padding: 12px;
+    background-color: aquamarine;
+    border: 5px solid  CornflowerBlue;
+    border-radius: 24px 24px 0 0;
+    display: inline-block;
+    position: relative;
+    top: 5px;
+    left: 20px;
+    cursor: pointer;
+    
+
+}
+.tab-switch:checked + label { border-bottom-color: aquamarine   }
+
+.druha {background-color: dodgerblue;}
+
+.gradient {background: linear-gradient(aquamarine, dodgerblue); height: 100px;}
+
+.akordeon p {
+  max-height: 0;
+  overflow: hidden;
+  background-color: darkslateblue;
+  color: rgb(250, 228, 228);
+  max-width: 800px;
+  padding: 0 12px;
+  margin: 0 auto;
+  transition: all 0.5s ease;
+}
+
+.akordeon label {
+    cursor: pointer;
+    background: linear-gradient( aquamarine,  rgb(74, 172, 202), aquamarine);
+    color: rgb(8, 8, 8);
+    display: block;
+    max-width: 800px;
+    padding:  12px;
+    margin: auto;
+}
+
+.akordeon input {display: none;}
+
+.akordeon label {cursor: pointer; background-color: darkturquoise;}
+
+input[type="checkbox"]:checked + p {max-height: 200px;}
+
+ </style>
+</head>
+<body>
+    <a class="odkaz" href="index.html">Zpět na hlavní stránku</a>
+<section>
+    <h1>Spongebob v kalhotách
+ </h1>
+ <div class="tabs">
+    <input type="radio" name="tab-switch" class="tab-switch" id="hlavni-popis">
+    <label class="tab-head" for="hlavni-popis">Hlavní popis</label>
+    <input type="radio" name="tab-switch" class="tab-switch" id="hlavni-postava">
+    <label class="tab-head" for="hlavni-postava">Hlavní postava</label>
+    <input type="radio" name="tab-switch" class="tab-switch" id="specialni-dily">
+    <label class="tab-head" for="specialni-dily">Speciální díly</label>
+
+    
+    
+    <p class="hlavni-popis">
+        <img src=https://tse2.mm.bing.net/th/id/OIP.wHwq2QRXkI-mtM62HS4eiQHaJs?rs=1&pid=ImgDetMain&o=7&rm=3>
+        Spongebob je veselá, hravá, optimistická, hranatá a žlutá mořská houba, která má kamaráda Patrika (hvězdici) a pracuje v restauraci u pana Krabse (Křupavý Krab) jako kuchař, kde pracuje také Sépiák, který nemá Spongeboba rád.
+        <br>
+        <br>
+    </p>
+    <p class="hlavni-postava"> 
+        pongebob v kalhotách (SpongeBob SquarePants) – Hlavní postava seriálu; mořská houba v kalhotách. Bydlí v ananasu a pracuje u Křupavého Kraba jako kuchař. Navštěvuje vodáckou školu.
+    </p>
+    <p class="specialni-dily">
+        Ve speciálních dílech, pirát Očko ze začátku seriálu vyvádí se svým papouškem Pottym hlouposti. Místo známé znělky je tu hraná scéna piráta, kterého nehraje nikdo jiný, než originální dabér Spongeboba v angličtině – Tom Kenny. Je to ohromný fanoušek Spongeboba. Má vše s obrázkem Spongeboba, včetně trenek.
+    </p>
+</div>
+ 
+
+ 
+</section>
+
+<div class="gradient"> </div>
+
+<section class="druha">
+<div class="akordeon">
+<label for="cas"> Zpátky v čase</label>
+    <input type="checkbox" id="cas">
+    <p>
+Původní film o SpongeBobovi, který byl natočen už v roce 2004, měl být finálním zakončením příběhu. Proto se všechny příběhy o žlutém hrdinovi, včetně nejnovějšího celovečerního filmu SpongeBob ve filmu: Houba na suchu, mají odehrávat před touto dějovou linkou, i když byly natočeny až po ní.
+</p>
+<label for="zivot">A žili šťastně…</label>
+<input type="checkbox" id="zivot">
+<p>
+    Hlas Planktonovy počítačové manželky Karen patří ve skutečnosti americké herečce Jill Talley, která je provdána za představitele Planktona, kterého dabuje Tom Kenny, i v reálném životě. To je teprve skutečná romantika!
+</p>
+<label for="mozek"> Jde to i bez mozku</label>
+<input type="checkbox" id="mozek">
+<p>
+    Patrick je v seriálu vyobrazen jako nejhloupější postava, protože mořské hvězdice nemají mozek. Nicméně, i přesto si můžeme v jednom z dílů povšimnout, že Patrik vychodil místní školu, což většina z postav nikdy nezvládla. A pak, že nemůže studovat každý.
+</p>
+
+</div>
+
+</section>
+</body>
+</html>
